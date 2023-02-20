@@ -6,7 +6,7 @@ Welcome to the CaImAnPackage wiki!
 3. Create new environment in Anaconda:
 - Open the terminal or Anaconda prompt
 - Change working directory to the package location (i.e. `cd /Users/User/Downloads/CaImAnPackage`)
-- Type: `conda env create --name caimanpackage --file=environments.yml`
+- Type: `conda env create --file=environments.yml`
 4. Activate new environment
 `conda activate caimanpackage`
 5. Run package
