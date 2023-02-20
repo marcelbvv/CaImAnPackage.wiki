@@ -17,20 +17,28 @@ Welcome to the CaImAnPackage wiki!
 This package relies on the following organisation of data:
 
 ```bash
-├── SST
-│   ├── 2022.05.20
-│       └── M_20
-│           ├── T_01
-│           ├── T_02
-│           ├── T_03
-│           ├── T_04
-│           └── T_05
-│   ├── 2022.05.21
-│   ├── 2022.05.22
-│   └── 2022.05.23
-├── Pyramidal
-├── PV
-└── VIP
+├── 2022.05.20
+    ├── M_20
+        ├── T_01
+            ├── suite2p
+                └── plane0
+                    ├── F.npy
+                    ├── Fneu.npy
+                    ├── iscell.npy
+                    ├── ops.npy
+                    ├── spks.npy
+                    └── stat.npy
+            ├── T_01.txt
+            ├── Tseries_01.xml
+            └── Vid_01_proc.npy
+        ├── T_02
+        ├── T_03
+        ├── T_04
+        └── T_05
+    └── M_21
+├── 2022.05.21
+├── 2022.05.22
+└── 2022.05.23
 ```
 In order to run an analysis, a dataset is required. A dataset (usually grouped by genotype or experiment) is a file containing a list of the locations of experimental data.
 ## Creating dataset
